@@ -1,4 +1,8 @@
 .vscode/
 *.out
 *.exe
+
+# executables
 main
+threeMostFrequent
+threeLeastFrequent
