@@ -1,4 +1,4 @@
-// finds 3 most frequent numbers and multiplies them together
+// finds 3 least frequent numbers and multiplies them together
 #include <iostream>
 #include <fstream>
 #include <unordered_map>
