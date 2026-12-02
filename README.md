@@ -2,19 +2,28 @@
 
 Contains all my solutions for the 2026 Advent of Code.
 
+## Solutions
+
+| Day | Programs |
+| --- | --- |
+| 1 | `threeMostFrequent.cpp`, `threeLeastFrequent.cpp` |
+| 2 | `findLongestDistance.cpp`, `findLongestDistanceAfterRearranging.cpp` |
+
 ## Requirements
 
 - A C++ compiler such as `g++`
 
-## Running a Solution
+## Build and Run
 
-From the repository root, enter the solution directory so that `input.txt`
-can be found relative to the executable:
+Each program reads `input.txt` from its current working directory. Run it from
+the corresponding day directory, and compile the source file you want to run.
+For example:
 
 ```bash
-cd day1
-g++ -std=c++17 -Wall -Wextra -pedantic main.cpp -o main
+cd day2
+g++ -std=c++17 -Wall -Wextra -pedantic findLongestDistanceAfterRearranging.cpp -o main
 ./main
 ```
 
-Replace `day1` with the directory for the puzzle you want to run.
+To run a different solution, replace the source filename with the desired
+program from the table above.
