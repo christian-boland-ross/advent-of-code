@@ -4,10 +4,11 @@ Contains all my solutions for the 2026 Advent of Code.
 
 ## Solutions
 
-| Day | Programs |
-| --- | --- |
-| 1 | `threeMostFrequent.cpp`, `threeLeastFrequent.cpp` |
-| 2 | `findLongestDistance.cpp`, `findLongestDistanceAfterRearranging.cpp` |
+| Day | Part 1 | Part 2 |
+| --- | --- | --- |
+| 1 | [threeMostFrequent.cpp](day1/threeMostFrequent.cpp) | [threeLeastFrequent.cpp](day1/threeLeastFrequent.cpp) |
+| 2 | [findLongestDistance.cpp](day2/findLongestDistance.cpp) | [findLongestDistanceAfterRearranging.cpp](day2/findLongestDistanceAfterRearranging.cpp) |
+| 3 | [squaresInGrid.cpp](day3/squaresInGrid.cpp) | [rotatedSquaresInGrid.cpp](day3/rotatedSquaresInGrid.cpp) |
 
 ## Requirements
 
