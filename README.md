@@ -11,6 +11,7 @@ Contains all my solutions for the 2026 Advent of Code.
 | 3 | [squaresInGrid.cpp](day3/squaresInGrid.cpp) | [rotatedSquaresInGrid.cpp](day3/rotatedSquaresInGrid.cpp) |
 | 4 | [minPatternLength.cpp](day4/minPatternLength.cpp) | [longBarcodeMinPatternLength.cpp](day4/longBarcodeMinPatternLength.cpp) |
 | 5 | [sumOfPossibilities.cpp](day5/sumOfPossibilities.cpp) | [sumOfFourPossibilities.cpp](day5/sumOfFourPossibilities.cpp) |
+| 6 | [graphCentre.cpp](day6/graphCentre.cpp) | [orientGraph.cpp](day6/orientGraph.cpp) |
 
 ## Requirements
 
