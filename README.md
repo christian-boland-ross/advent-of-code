@@ -12,6 +12,8 @@ Contains all my solutions for the 2026 Advent of Code.
 | 4 | [minPatternLength.cpp](day4/minPatternLength.cpp) | [longBarcodeMinPatternLength.cpp](day4/longBarcodeMinPatternLength.cpp) |
 | 5 | [sumOfPossibilities.cpp](day5/sumOfPossibilities.cpp) | [sumOfFourPossibilities.cpp](day5/sumOfFourPossibilities.cpp) |
 | 6 | [graphCentre.cpp](day6/graphCentre.cpp) | [orientGraph.cpp](day6/orientGraph.cpp) |
+| 7 | [followInstructions.cpp](day7/followInstructions.cpp) | [followInstructionsToFindX.cpp](day7/followInstructionsToFindX.cpp) |
+
 
 ## Requirements
 
