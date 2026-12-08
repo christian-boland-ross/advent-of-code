@@ -17,3 +17,4 @@ orientGraph
 followInstructions
 followInstructionsToFindX
 generatePassword
+generateAlteredPassword
