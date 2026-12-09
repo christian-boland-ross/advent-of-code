@@ -19,3 +19,4 @@ followInstructionsToFindX
 generatePassword
 generateAlteredPassword
 deduceTraces
+deduceCompleteCircuit

@@ -14,7 +14,7 @@ Contains all my solutions for the 2026 Advent of Code.
 | 6 | [graphCentre.cpp](day6/graphCentre.cpp) | [orientGraph.cpp](day6/orientGraph.cpp) |
 | 7 | [followInstructions.cpp](day7/followInstructions.cpp) | [followInstructionsToFindX.cpp](day7/followInstructionsToFindX.cpp) |
 | 8 | [generatePassword.cpp](day8/generatePassword.cpp) | [generateAlteredPassword.cpp](day8/generateAlteredPassword.cpp) |
-
+| 9 | [deduceTraces.cpp](day9/deduceTraces.cpp) | [deduceCompleteCircuit.cpp](day9/deduceCompleteCircuit.cpp) |
 
 ## Requirements
 
