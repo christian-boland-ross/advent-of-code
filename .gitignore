@@ -20,3 +20,4 @@ generatePassword
 generateAlteredPassword
 deduceTraces
 deduceCompleteCircuit
+shelterRobots
