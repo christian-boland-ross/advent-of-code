@@ -21,3 +21,4 @@ generateAlteredPassword
 deduceTraces
 deduceCompleteCircuit
 shelterRobots
+shelterRobotsByBroadcast
